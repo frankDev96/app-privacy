@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { apps } from "@/content/apps";
 import { publicPath } from "@/lib/public-path";
 
@@ -20,8 +21,9 @@ export default function Home() {
       <ul className="mt-10 space-y-4">
         {apps.map((app) => (
           <li key={app.slug}>
-            <div
-              className={`flex items-center gap-4 rounded-2xl px-4 py-4 ${cards[app.slug] ?? "bg-white text-zinc-950"}`}
+            <Link
+              href={`/${app.slug}/`}
+              className={`flex items-center gap-4 rounded-2xl px-4 py-4 transition hover:brightness-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-400 ${cards[app.slug] ?? "bg-white text-zinc-950"}`}
             >
               <img
                 src={publicPath(app.icon)}
@@ -34,7 +36,7 @@ export default function Home() {
                   {app.summary}
                 </span>
               </span>
-            </div>
+            </Link>
           </li>
         ))}
       </ul>
