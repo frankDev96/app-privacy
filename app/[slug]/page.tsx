@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HelpEscapeArrowTesting } from "@/components/help-escape-arrow-testing";
 import { HydrofitBeta } from "@/components/hydrofit-beta";
@@ -58,7 +59,12 @@ export default async function AppDetailsPage({
     <div className={pageBackground[slug]}>
       <header className="mx-auto flex w-full max-w-2xl items-center justify-between gap-4 px-6 pt-14">
         <p className="text-sm font-medium text-zinc-500">PlaystackInteractive</p>
-        <p className="text-sm font-medium text-zinc-500">Privacy policy</p>
+        <Link
+          href={`/${slug}/privacy/`}
+          className="text-sm font-medium text-zinc-500 underline underline-offset-4"
+        >
+          Privacy policy
+        </Link>
       </header>
       <div className="mx-auto flex w-full max-w-2xl items-center gap-4 px-6 pt-8 mb-4">
         <img

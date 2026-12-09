@@ -104,19 +104,23 @@ export function HelpEscapeArrowTesting() {
             </h3>
             <ol className="mt-3 space-y-3">
               {steps.map((step) => (
-                <li
-                  key={step.href}
-                  className={`${step.className} flex items-center gap-4 rounded-2xl px-4 py-4 text-white`}
-                >
-                  <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-sm font-semibold">
-                    {step.step}
-                  </span>
-                  <span>
-                    <span className="block font-semibold">{step.title}</span>
-                    <span className="mt-0.5 block text-sm text-white/90">
-                      {step.detail}
+                <li key={step.href}>
+                  <a
+                    href={step.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${step.className} flex items-center gap-4 rounded-2xl px-4 py-4 text-white transition hover:brightness-95`}
+                  >
+                    <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-sm font-semibold">
+                      {step.step}
                     </span>
-                  </span>
+                    <span>
+                      <span className="block font-semibold">{step.title}</span>
+                      <span className="mt-0.5 block text-sm text-white/90">
+                        {step.detail}
+                      </span>
+                    </span>
+                  </a>
                 </li>
               ))}
             </ol>
