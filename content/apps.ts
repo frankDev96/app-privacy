@@ -21,6 +21,13 @@ export const apps: PrivacyApp[] = [
     effectiveDate: "1 November 2026",
     icon: "/icons/help-escape-arrow.webp",
   },
+  {
+    slug: "nutstackworkshopsort",
+    name: "Nut Stack Workshop Sort",
+    summary: "3D hex nut sorting workshop puzzle.",
+    effectiveDate: "26 December 2026",
+    icon: "/icons/nut-stack-workshop-sort.png",
+  },
 ];
 
 export function getApp(slug: string): PrivacyApp | undefined {

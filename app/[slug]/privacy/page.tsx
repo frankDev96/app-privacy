@@ -49,6 +49,8 @@ export default async function PrivacyPage({
           ? "hydrofit"
           : slug === "helpescapearrow"
             ? "arrow"
+            : slug === "nutstackworkshopsort"
+              ? "nut"
             : undefined
       }
     >
