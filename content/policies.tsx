@@ -193,7 +193,92 @@ export function HelpEscapeArrowPolicy() {
   );
 }
 
+export function NutStackWorkshopSortPolicy() {
+  return (
+    <>
+      <section className="space-y-3">
+        <p>
+          This policy describes how Nut Stack Workshop Sort handles information.
+          Nut Stack Workshop Sort is an offline casual puzzle game distributed
+          for Android.
+        </p>
+        <p>
+          The app does not require account registration or login, and it does
+          not send game progress or settings to a developer server.
+        </p>
+      </section>
+
+      <PolicySection title="Information stored on your device">
+        <p>
+          Nut Stack Workshop Sort stores game progress and settings locally on
+          the device in user://save.cfg using Godot&apos;s ConfigFile. This
+          information is kept on the device and is not transmitted off it.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Personal data and data collection">
+        <p>
+          The app does not collect personal data such as an account name,
+          email address, phone number, or location. It does not collect
+          contacts, photos, microphone audio, or camera data.
+        </p>
+        <p>
+          The app does not run its own analytics and does not use advertising,
+          crash reporting, social SDKs, or other third-party tracking SDKs.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Network and internet use">
+        <p>
+          Nut Stack Workshop Sort functions completely offline. It does not make
+          HTTP requests and does not have a network service for storing or
+          syncing game data.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Device permissions">
+        <p>
+          The app does not request sensitive permissions for the camera,
+          microphone, contacts, location, or external storage.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="This website">
+        <p>
+          This website publishes the app&apos;s policy and does not ask for an
+          account or personal information. The service hosting the site may
+          keep ordinary connection logs, such as IP address, browser type, and
+          requested page, to operate and secure the site.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Children">
+        <p>
+          Nut Stack Workshop Sort is intended for a general audience. Because
+          the app does not collect or transmit personal data, it does not
+          knowingly collect personal data from children.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Changes">
+        <p>
+          If this policy changes, the updated version will be posted on this
+          page with a new effective date.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Contact">
+        <p>
+          Privacy questions can be sent through the contact published for Nut
+          Stack Workshop Sort on its app listing.
+        </p>
+      </PolicySection>
+    </>
+  );
+}
+
 export const policies: Record<string, ComponentType> = {
   hydrofit: HydrofitPolicy,
   helpescapearrow: HelpEscapeArrowPolicy,
+  nutstackworkshopsort: NutStackWorkshopSortPolicy,
 };

@@ -3,12 +3,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HelpEscapeArrowTesting } from "@/components/help-escape-arrow-testing";
 import { HydrofitBeta } from "@/components/hydrofit-beta";
+import { NutStackWorkshopSortTesting } from "@/components/nut-stack-workshop-sort-testing";
 import { apps, getApp } from "@/content/apps";
 import { publicPath } from "@/lib/public-path";
 
 const details = {
   hydrofit: HydrofitBeta,
   helpescapearrow: HelpEscapeArrowTesting,
+  nutstackworkshopsort: NutStackWorkshopSortTesting,
 };
 
 const pageBackground: Record<string, string> = {
@@ -16,6 +18,8 @@ const pageBackground: Record<string, string> = {
     "min-h-full bg-[linear-gradient(180deg,#d7ecff_0%,#e7fff6_220px,#f6f5f2_460px)]",
   helpescapearrow:
     "min-h-full bg-[linear-gradient(180deg,#fce7f3_0%,#ffedd5_200px,#cffafe_420px,#f6f5f2_680px)]",
+  nutstackworkshopsort:
+    "min-h-full bg-[linear-gradient(180deg,#ffedd5_0%,#fef3c7_200px,#cffafe_420px,#f6f5f2_680px)]",
 };
 
 export function generateStaticParams() {

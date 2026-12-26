@@ -12,6 +12,11 @@ const themes = {
     title:
       "w-fit bg-gradient-to-r from-[#c026d3] via-[#ea580c] to-[#0891b2] bg-clip-text text-transparent",
   },
+  nut: {
+    name: "text-[#c2410c]",
+    title:
+      "w-fit bg-gradient-to-r from-[#d97706] via-[#ea580c] to-[#0891b2] bg-clip-text text-transparent",
+  },
 } as const;
 
 export function PolicyDocument({
