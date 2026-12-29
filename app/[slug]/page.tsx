@@ -63,12 +63,22 @@ export default async function AppDetailsPage({
     <div className={pageBackground[slug]}>
       <header className="mx-auto flex w-full max-w-2xl items-center justify-between gap-4 px-6 pt-14">
         <p className="text-sm font-medium text-zinc-500">PlaystackInteractive</p>
-        <Link
-          href={`/${slug}/privacy/`}
-          className="text-sm font-medium text-zinc-500 underline underline-offset-4"
-        >
-          Privacy policy
-        </Link>
+        <div className="flex items-center gap-4">
+          {slug === "nutstackworkshopsort" && (
+            <Link
+              href={`/${slug}/terms/`}
+              className="text-sm font-medium text-zinc-500 underline underline-offset-4"
+            >
+              Terms of service
+            </Link>
+          )}
+          <Link
+            href={`/${slug}/privacy/`}
+            className="text-sm font-medium text-zinc-500 underline underline-offset-4"
+          >
+            Privacy policy
+          </Link>
+        </div>
       </header>
       <div className="mx-auto flex w-full max-w-2xl items-center gap-4 px-6 pt-8 mb-4">
         <img
