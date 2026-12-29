@@ -23,10 +23,12 @@ export function PolicyDocument({
   app,
   children,
   theme,
+  title = "Privacy Policy",
 }: {
   app: PrivacyApp;
   children: ReactNode;
   theme?: keyof typeof themes;
+  title?: string;
 }) {
   const tone = theme ? themes[theme] : undefined;
 
@@ -41,7 +43,7 @@ export function PolicyDocument({
       <h1
         className={`mt-1 text-3xl font-semibold tracking-tight ${tone?.title ?? ""}`}
       >
-        Privacy Policy
+        {title}
       </h1>
       <p className="mt-4 text-sm text-zinc-500">
         Effective date: {app.effectiveDate}
