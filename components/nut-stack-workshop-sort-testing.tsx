@@ -1,3 +1,5 @@
+import { publicPath } from "@/lib/public-path";
+
 const steps = [
   {
     step: "1",
@@ -49,6 +51,11 @@ export function NutStackWorkshopSortTesting() {
   return (
     <section className="mx-auto mt-8 w-full max-w-2xl px-6 pb-16">
       <div className="overflow-hidden rounded-3xl shadow-[0_20px_50px_-24px_rgba(234,88,12,0.55)]">
+        <img
+          src={publicPath("/images/nut-stack-workshop-sort-feature.png")}
+          alt="Nut Stack Workshop Sort feature graphic"
+          className="aspect-[1024/500] w-full object-cover"
+        />
         <div className="bg-gradient-to-br from-[#d97706] via-[#ea580c] to-[#0891b2] px-6 py-8 text-white">
           <p className="inline-flex rounded-full bg-white/20 px-3 py-1 text-xs font-semibold tracking-wide">
             Android · Puzzle

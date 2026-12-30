@@ -7,6 +7,10 @@ const cards: Record<string, string> = {
     "bg-gradient-to-r from-[#0077ff] to-[#12a36a] text-white",
   helpescapearrow:
     "bg-gradient-to-r from-[#c026d3] via-[#ea580c] to-[#0891b2] text-white",
+  marblesort:
+    "bg-gradient-to-r from-[#1d3e88] via-[#2563eb] to-[#9333ea] text-white",
+  nutstackworkshopsort:
+    "bg-gradient-to-r from-[#d97706] via-[#ea580c] to-[#0891b2] text-white",
 };
 
 export default function Home() {

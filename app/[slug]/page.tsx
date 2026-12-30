@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HelpEscapeArrowTesting } from "@/components/help-escape-arrow-testing";
 import { HydrofitBeta } from "@/components/hydrofit-beta";
+import { MarbleSort } from "@/components/marble-sort";
 import { NutStackWorkshopSortTesting } from "@/components/nut-stack-workshop-sort-testing";
 import { apps, getApp } from "@/content/apps";
 import { publicPath } from "@/lib/public-path";
@@ -11,6 +12,7 @@ const details = {
   hydrofit: HydrofitBeta,
   helpescapearrow: HelpEscapeArrowTesting,
   nutstackworkshopsort: NutStackWorkshopSortTesting,
+  marblesort: MarbleSort,
 };
 
 const pageBackground: Record<string, string> = {
@@ -20,6 +22,8 @@ const pageBackground: Record<string, string> = {
     "min-h-full bg-[linear-gradient(180deg,#fce7f3_0%,#ffedd5_200px,#cffafe_420px,#f6f5f2_680px)]",
   nutstackworkshopsort:
     "min-h-full bg-[linear-gradient(180deg,#ffedd5_0%,#fef3c7_200px,#cffafe_420px,#f6f5f2_680px)]",
+  marblesort:
+    "min-h-full bg-[linear-gradient(180deg,#101b4d_0%,#263a91_280px,#f5f7ff_650px)]",
 };
 
 export function generateStaticParams() {
@@ -62,7 +66,11 @@ export default async function AppDetailsPage({
   return (
     <div className={pageBackground[slug]}>
       <header className="mx-auto flex w-full max-w-2xl items-center justify-between gap-4 px-6 pt-14">
-        <p className="text-sm font-medium text-zinc-500">PlaystackInteractive</p>
+        <p
+          className={`text-sm font-medium ${slug === "marblesort" ? "text-white/75" : "text-zinc-500"}`}
+        >
+          PlaystackInteractive
+        </p>
         <div className="flex items-center gap-4">
           {slug === "nutstackworkshopsort" && (
             <Link
@@ -74,7 +82,7 @@ export default async function AppDetailsPage({
           )}
           <Link
             href={`/${slug}/privacy/`}
-            className="text-sm font-medium text-zinc-500 underline underline-offset-4"
+            className={`text-sm font-medium underline underline-offset-4 ${slug === "marblesort" ? "text-white/75" : "text-zinc-500"}`}
           >
             Privacy policy
           </Link>
@@ -87,8 +95,16 @@ export default async function AppDetailsPage({
           className="size-16 shrink-0 rounded-2xl bg-white object-cover shadow-sm"
         />
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">{app.name}</h1>
-          <p className="mt-1 text-sm text-zinc-600">{app.summary}</p>
+          <h1
+            className={`text-2xl font-semibold tracking-tight ${slug === "marblesort" ? "text-white" : ""}`}
+          >
+            {app.name}
+          </h1>
+          <p
+            className={`mt-1 text-sm ${slug === "marblesort" ? "text-white/80" : "text-zinc-600"}`}
+          >
+            {app.summary}
+          </p>
         </div>
       </div>
       <Detail />

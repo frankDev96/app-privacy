@@ -28,6 +28,13 @@ export const apps: PrivacyApp[] = [
     effectiveDate: "26 December 2026",
     icon: "/icons/nut-stack-workshop-sort.png",
   },
+  {
+    slug: "marblesort",
+    name: "Marble Sort",
+    summary: "A glossy, tactile color-sorting puzzle game.",
+    effectiveDate: "30 December 2026",
+    icon: "/icons/marble-sort.png",
+  },
 ];
 
 export function getApp(slug: string): PrivacyApp | undefined {

@@ -51,6 +51,8 @@ export default async function PrivacyPage({
             ? "arrow"
             : slug === "nutstackworkshopsort"
               ? "nut"
+            : slug === "marblesort"
+              ? "marble"
             : undefined
       }
     >
