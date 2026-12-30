@@ -277,8 +277,102 @@ export function NutStackWorkshopSortPolicy() {
   );
 }
 
+export function MarbleSortPolicy() {
+  return (
+    <>
+      <section className="space-y-3">
+        <p>
+          This policy explains how Marble Sort handles information. Marble Sort
+          is a single-player puzzle game distributed for Android.
+        </p>
+        <p>
+          The game does not require an account and does not send game progress
+          or settings to a developer server.
+        </p>
+      </section>
+
+      <PolicySection title="Information stored on your device">
+        <p>
+          Marble Sort keeps local save data on your device so you can continue
+          playing. This includes:
+        </p>
+        <ul className="list-disc space-y-1 pl-5">
+          <li>Coins, boosters, unlocked levels, and earned stars</li>
+          <li>Chapter milestone and daily treasure claim status</li>
+          <li>Sound and haptics preferences</li>
+          <li>The last level played and local notification preferences</li>
+        </ul>
+        <p>
+          This save data is stored locally and is not transmitted to a
+          developer server. Uninstalling the app removes its local save data.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Personal data and analytics">
+        <p>
+          Marble Sort does not request or collect a name, email address, phone
+          number, contacts, photos, microphone audio, precise location, or
+          other personal data.
+        </p>
+        <p>
+          The app does not run its own analytics and does not use advertising,
+          social, or third-party tracking SDKs.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Notifications">
+        <p>
+          Marble Sort may request permission to schedule local reminders about
+          free treasure chests and other gameplay reminders. These
+          notifications are generated on the device. They do not contain
+          personal data and can be disabled in the app or Android settings.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Advertising and purchases">
+        <p>
+          Marble Sort is designed to be ad-free and does not offer real-money
+          in-app purchases. Coins and boosters are earned through gameplay and
+          free treasure chests.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="This website">
+        <p>
+          This website publishes the app&apos;s policy and does not ask for an
+          account or personal information. The service hosting the site may
+          keep ordinary connection logs, such as IP address, browser type, and
+          requested page, to operate and secure the site.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Children">
+        <p>
+          Marble Sort is designed for children and families. The app does not
+          knowingly collect personal information from children.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Changes">
+        <p>
+          If this policy changes, the updated version will be posted on this
+          page with a new effective date.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Contact">
+        <p>
+          Privacy questions can be sent through the contact published for
+          Marble Sort on its app listing.
+        </p>
+      </PolicySection>
+    </>
+  );
+}
+
 export const policies: Record<string, ComponentType> = {
   hydrofit: HydrofitPolicy,
   helpescapearrow: HelpEscapeArrowPolicy,
   nutstackworkshopsort: NutStackWorkshopSortPolicy,
+  marblesort: MarbleSortPolicy,
 };

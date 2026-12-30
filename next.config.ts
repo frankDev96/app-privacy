@@ -5,6 +5,9 @@ const basePath = process.env.PAGES_BASE_PATH?.replace(/\/$/, "");
 const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
+  experimental: {
+    agentUpgrade: "security",
+  },
   ...(basePath ? { basePath } : {}),
   turbopack: {
     rules: {

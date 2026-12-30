@@ -17,6 +17,11 @@ const themes = {
     title:
       "w-fit bg-gradient-to-r from-[#d97706] via-[#ea580c] to-[#0891b2] bg-clip-text text-transparent",
   },
+  marble: {
+    name: "text-[#4338ca]",
+    title:
+      "w-fit bg-gradient-to-r from-[#4338ca] via-[#2563eb] to-[#a21caf] bg-clip-text text-transparent",
+  },
 } as const;
 
 export function PolicyDocument({
