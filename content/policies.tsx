@@ -370,9 +370,93 @@ export function MarbleSortPolicy() {
   );
 }
 
+export function CastleBurnersPolicy() {
+  return (
+    <>
+      <section className="space-y-3">
+        <p>
+          This policy explains how Castle Burners handles information. Castle
+          Burners is a 2D physics-based, turn-based artillery and castle
+          destruction game for Android.
+        </p>
+        <p>
+          The app does not require an account and does not send gameplay
+          progress or settings to a developer-operated server.
+        </p>
+      </section>
+
+      <PolicySection title="Information stored on your device">
+        <p>
+          Castle Burners may store local game progress and preferences on your
+          device so you can continue playing and retain your settings. This
+          may include level or match progress, unlocked content, saved
+          settings, and notification preferences.
+        </p>
+        <p>
+          This information is stored locally and is not transmitted to a
+          developer server. Uninstalling the app removes its local app data,
+          subject to Android backup settings.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Personal data and analytics">
+        <p>
+          Castle Burners does not ask for a name, email address, phone number,
+          contacts, photos, microphone audio, precise location, or other
+          personal profile information.
+        </p>
+        <p>
+          The app does not operate its own analytics service and, as currently
+          distributed, does not use advertising or third-party tracking SDKs.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Notifications">
+        <p>
+          Castle Burners may request Android permission to schedule local
+          notifications. These notifications are generated on your device,
+          can be managed in the app or Android settings, and do not require
+          an account.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="This website">
+        <p>
+          This website publishes the app&apos;s policy and does not ask for an
+          account or personal information. The service hosting the site may
+          keep ordinary connection logs, such as IP address, browser type, and
+          requested page, to operate and secure the site.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Children">
+        <p>
+          Castle Burners is not directed at children under 13. We do not
+          knowingly collect personal information from children.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Changes">
+        <p>
+          If this policy changes, the updated version will be posted on this
+          page with a new effective date.
+        </p>
+      </PolicySection>
+
+      <PolicySection title="Contact">
+        <p>
+          Privacy questions can be sent through the contact published for
+          Castle Burners on its Google Play listing.
+        </p>
+      </PolicySection>
+    </>
+  );
+}
+
 export const policies: Record<string, ComponentType> = {
   hydrofit: HydrofitPolicy,
   helpescapearrow: HelpEscapeArrowPolicy,
   nutstackworkshopsort: NutStackWorkshopSortPolicy,
   marblesort: MarbleSortPolicy,
+  castleburners: CastleBurnersPolicy,
 };

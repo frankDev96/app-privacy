@@ -11,6 +11,8 @@ const cards: Record<string, string> = {
     "bg-gradient-to-r from-[#1d3e88] via-[#2563eb] to-[#9333ea] text-white",
   nutstackworkshopsort:
     "bg-gradient-to-r from-[#d97706] via-[#ea580c] to-[#0891b2] text-white",
+  castleburners:
+    "bg-gradient-to-r from-[#071b3a] via-[#174f8f] to-[#ca8a04] text-white",
 };
 
 export default function Home() {

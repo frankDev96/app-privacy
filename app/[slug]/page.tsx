@@ -5,6 +5,7 @@ import { HelpEscapeArrowTesting } from "@/components/help-escape-arrow-testing";
 import { HydrofitBeta } from "@/components/hydrofit-beta";
 import { MarbleSort } from "@/components/marble-sort";
 import { NutStackWorkshopSortTesting } from "@/components/nut-stack-workshop-sort-testing";
+import { CastleBurners } from "@/components/castle-burners";
 import { apps, getApp } from "@/content/apps";
 import { publicPath } from "@/lib/public-path";
 
@@ -13,6 +14,7 @@ const details = {
   helpescapearrow: HelpEscapeArrowTesting,
   nutstackworkshopsort: NutStackWorkshopSortTesting,
   marblesort: MarbleSort,
+  castleburners: CastleBurners,
 };
 
 const pageBackground: Record<string, string> = {
@@ -24,6 +26,8 @@ const pageBackground: Record<string, string> = {
     "min-h-full bg-[linear-gradient(180deg,#ffedd5_0%,#fef3c7_200px,#cffafe_420px,#f6f5f2_680px)]",
   marblesort:
     "min-h-full bg-[linear-gradient(180deg,#101b4d_0%,#263a91_280px,#f5f7ff_650px)]",
+  castleburners:
+    "min-h-full bg-[linear-gradient(180deg,#071b3a_0%,#124a89_320px,#f2f6ff_720px)]",
 };
 
 export function generateStaticParams() {

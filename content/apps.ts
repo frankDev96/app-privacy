@@ -35,6 +35,14 @@ export const apps: PrivacyApp[] = [
     effectiveDate: "30 December 2026",
     icon: "/icons/marble-sort.png",
   },
+  {
+    slug: "castleburners",
+    name: "Castle Burners",
+    summary:
+      "A 2D physics-based, turn-based artillery and castle destruction game.",
+    effectiveDate: "1 January 2027",
+    icon: "/icons/castle-burners.png",
+  },
 ];
 
 export function getApp(slug: string): PrivacyApp | undefined {
