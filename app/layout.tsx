@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
+import { publicPath } from "@/lib/public-path";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,7 +15,8 @@ export const metadata: Metadata = {
   },
   description: "Apps published by PlaystackInteractive.",
   icons: {
-    icon: "/icons/app-privacy.png",
+    icon: publicPath("/icons/app-privacy.png"),
+    apple: publicPath("/icons/app-privacy.png"),
   },
 };
 
