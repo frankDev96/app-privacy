@@ -22,6 +22,11 @@ const themes = {
     title:
       "w-fit bg-gradient-to-r from-[#4338ca] via-[#2563eb] to-[#a21caf] bg-clip-text text-transparent",
   },
+  castle: {
+    name: "text-[#174f8f]",
+    title:
+      "w-fit bg-gradient-to-r from-[#071b3a] via-[#174f8f] to-[#ca8a04] bg-clip-text text-transparent",
+  },
 } as const;
 
 export function PolicyDocument({
