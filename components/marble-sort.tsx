@@ -19,6 +19,27 @@ const features = [
   },
 ];
 
+const testingSteps = [
+  {
+    step: "1",
+    title: "Join the tester group",
+    detail: "Join the Marble Sort Google Group.",
+    href: "https://groups.google.com/g/marble-sort-testers",
+  },
+  {
+    step: "2",
+    title: "Opt in as a tester",
+    detail: "Open the closed test on the web.",
+    href: "https://play.google.com/apps/testing/com.marblesort",
+  },
+  {
+    step: "3",
+    title: "Download on Android",
+    detail: "Install Marble Sort from Google Play.",
+    href: "https://play.google.com/store/apps/details?id=com.marblesort",
+  },
+];
+
 export function MarbleSort() {
   return (
     <section className="mx-auto mt-8 w-full max-w-2xl px-6 pb-16">
@@ -62,6 +83,56 @@ export function MarbleSort() {
             <p className="mt-1 text-sm leading-6 text-white/80">
               Clear levels at your own pace, earn stars, unlock new worlds,
               and collect free rewards without ads or real-money purchases.
+            </p>
+          </div>
+
+          <div className="mt-8">
+            <h3 className="text-lg font-semibold text-[#172554]">
+              How to join
+            </h3>
+            <ol className="mt-3 space-y-3">
+              {testingSteps.map((step) => (
+                <li key={step.href}>
+                  <a
+                    href={step.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-4 rounded-2xl bg-gradient-to-r from-[#1d3e88] to-[#9333ea] px-4 py-4 text-white transition hover:brightness-95"
+                  >
+                    <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-sm font-semibold">
+                      {step.step}
+                    </span>
+                    <span>
+                      <span className="block font-semibold">{step.title}</span>
+                      <span className="mt-0.5 block text-sm text-white/90">
+                        {step.detail}
+                      </span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+
+          <div className="mt-6 rounded-2xl bg-[#eef2ff] px-5 py-5 text-[#172554]">
+            <p className="text-sm font-semibold">Testing participation</p>
+            <p className="mt-1 text-sm leading-6 text-[#334155]">
+              Install Marble Sort from Google Play and keep it installed for
+              the full 14-day testing period. Playing regularly and sharing
+              feedback on gameplay, bugs, and screen scaling helps a lot.
+            </p>
+          </div>
+
+          <div className="mt-4 rounded-2xl bg-gradient-to-br from-[#172554] via-[#2563eb] to-[#9333ea] px-5 py-5 text-white">
+            <h3 className="text-lg font-semibold">Mutual support</h3>
+            <p className="mt-2 text-sm leading-6 text-white/95">
+              I need to fulfill the 14-day closed testing phase and will keep
+              your app installed and actively test it for the full 14 days in
+              return.
+            </p>
+            <p className="mt-3 text-sm leading-6 text-white/95">
+              Share your Google Group and testing links. I will join your group,
+              install your app, and reply with proof right away.
             </p>
           </div>
         </div>

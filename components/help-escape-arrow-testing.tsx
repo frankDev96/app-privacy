@@ -132,7 +132,7 @@ export function HelpEscapeArrowTesting() {
           </div>
 
           <div className="rounded-2xl bg-[#fff7ed] px-4 py-4 text-[#9a3412]">
-            <p className="text-sm font-semibold">Keep it installed for 14 days</p>
+            <p className="text-sm font-semibold">Testing participation</p>
             <p className="mt-1 text-sm leading-6">
               The game needs to stay on the device for the full testing period.
               Feedback on level difficulty, screen scaling, gameplay, and bugs

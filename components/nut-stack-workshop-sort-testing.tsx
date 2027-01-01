@@ -4,22 +4,22 @@ const steps = [
   {
     step: "1",
     title: "Join the Google Group",
-    detail: "Dummy testing step. The link is not active.",
-    link: "https://groups.google.com/g/dummy-nut-stack-workshop-sort",
+    detail: "Join the Nut Stack Sort tester group.",
+    link: "https://groups.google.com/g/nut-stack-sort-testers",
     className: "bg-[#d97706]",
   },
   {
     step: "2",
-    title: "Opt in as a closed tester",
-    detail: "Dummy testing step. The link is not active.",
-    link: "https://play.google.com/apps/testing/com.nutstackworkshopsort",
+    title: "Join on the web",
+    detail: "Opt in to the Nut Stack Sort closed test.",
+    link: "https://play.google.com/apps/testing/com.nutstacksort",
     className: "bg-[#ea580c]",
   },
   {
     step: "3",
-    title: "Download and test the game",
-    detail: "Dummy testing step. The link is not active.",
-    link: "https://play.google.com/store/apps/details?id=com.nutstackworkshopsort",
+    title: "Join on Android",
+    detail: "Open the Nut Stack Sort Google Play listing.",
+    link: "https://play.google.com/store/apps/details?id=com.nutstacksort",
     className: "bg-[#0891b2]",
   },
 ];
@@ -70,8 +70,8 @@ export function NutStackWorkshopSortTesting() {
 
         <div className="space-y-4 bg-white px-6 py-6">
           <p className="text-[15px] leading-7 text-[#243044]">
-            This page follows the closed-testing format while the Nut Stack
-            Workshop Sort testing links are being prepared.
+            Join the tester group, opt in to the closed test, and install Nut
+            Stack Sort from Google Play.
           </p>
 
           <div className="rounded-2xl bg-gradient-to-r from-[#fff7ed] via-[#fffbeb] to-[#ecfeff] px-4 py-4">
@@ -99,47 +99,51 @@ export function NutStackWorkshopSortTesting() {
 
           <div>
             <h3 className="text-lg font-semibold text-[#7c2d12]">
-              How to participate
+              How to join the closed test
             </h3>
-            <p className="mt-2 text-sm leading-6 text-zinc-600">
-              Dummy links below are plain text and are not clickable.
-            </p>
             <ol className="mt-3 space-y-3">
               {steps.map((step) => (
-                <li
-                  key={step.step}
-                  className={`${step.className} flex items-center gap-4 rounded-2xl px-4 py-4 text-white`}
-                >
-                  <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-sm font-semibold">
-                    {step.step}
-                  </span>
-                  <span className="min-w-0">
-                    <span className="block font-semibold">{step.title}</span>
-                    <span className="mt-0.5 block text-sm text-white/90">
-                      {step.detail}
+                <li key={step.link}>
+                  <a
+                    href={step.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${step.className} flex items-center gap-4 rounded-2xl px-4 py-4 text-white transition hover:brightness-95`}
+                  >
+                    <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-sm font-semibold">
+                      {step.step}
                     </span>
-                    <span className="mt-1 block break-all text-xs text-white/75">
-                      {step.link}
+                    <span className="min-w-0">
+                      <span className="block font-semibold">{step.title}</span>
+                      <span className="mt-0.5 block text-sm text-white/90">
+                        {step.detail}
+                      </span>
                     </span>
-                  </span>
+                  </a>
                 </li>
               ))}
             </ol>
           </div>
 
           <div className="rounded-2xl bg-[#fff7ed] px-4 py-4 text-[#9a3412]">
-            <p className="text-sm font-semibold">Testing period placeholder</p>
+            <p className="text-sm font-semibold">Testing participation</p>
             <p className="mt-1 text-sm leading-6">
-              The final testing instructions and 14-day requirements will be
-              added when the test track is ready.
+              Install the app from Google Play and keep it installed for the
+              full 14-day testing period. Playing regularly and sharing feedback
+              on gameplay, bugs, and screen scaling helps a lot.
             </p>
           </div>
 
           <div className="rounded-2xl bg-gradient-to-br from-[#d97706] via-[#ea580c] to-[#0891b2] px-5 py-5 text-white">
             <h3 className="text-lg font-semibold">Let&apos;s support each other</h3>
             <p className="mt-2 text-sm leading-6 text-white/95">
-              Closed-testing links and participation details for Nut Stack
-              Workshop Sort will be shared here once finalized.
+              I need to fulfill the 14-day closed testing phase and will keep
+              your app installed and actively test it for the full 14 days in
+              return.
+            </p>
+            <p className="mt-3 text-sm leading-6 text-white/95">
+              Share your Google Group and testing links. I will join your group,
+              install your app, and reply with proof right away.
             </p>
           </div>
         </div>

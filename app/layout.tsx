@@ -13,6 +13,9 @@ export const metadata: Metadata = {
     template: "%s · PlaystackInteractive",
   },
   description: "Apps published by PlaystackInteractive.",
+  icons: {
+    icon: "/icons/app-privacy.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
