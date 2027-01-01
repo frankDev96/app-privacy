@@ -99,6 +99,17 @@ export function HydrofitBeta() {
             </ol>
           </div>
 
+          <div className="rounded-2xl bg-[#eaf2ff] px-4 py-4">
+            <p className="text-sm font-semibold text-[#0058bf]">
+              Testing participation
+            </p>
+            <p className="mt-1 text-sm leading-6 text-[#243044]">
+              Install HydroFit from Google Play and keep it installed for the
+              full 14-day testing period. Playing regularly and sharing feedback
+              on gameplay, bugs, and screen scaling helps a lot.
+            </p>
+          </div>
+
           <div className="rounded-2xl bg-gradient-to-br from-[#ff8a4c] to-[#f43f5e] px-5 py-5 text-white">
             <h3 className="text-lg font-semibold">Mutual support</h3>
             <p className="mt-2 text-sm leading-6 text-white/95">
